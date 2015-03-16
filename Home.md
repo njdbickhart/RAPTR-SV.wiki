@@ -5,23 +5,23 @@ This wiki is designed to give you an introduction to RAPTR-SV by giving workflow
 
 #General prerequisites
 RAPTR-SV is designed to run on Linux systems and currently requires the following programs to be installed on your path:
-*[Mrsfast-Ultra](http://mrsfast.sourceforge.net/Home)
-*[Java version 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
+* [Mrsfast-Ultra](http://mrsfast.sourceforge.net/Home)
+* [Java version 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
 
 You can get more detailed information on how to install prerequisite programs and how to place them on your path within the [installation page](https://github.com/njdbickhart/RAPTR-SV/wiki/installation).
 
 #Input data
 RAPTR-SV requires you to provide the following data in order to make SV calls:
-*A reference genome fasta file indexed using [MrsFast-Ultra](http://mrsfast.sourceforge.net/Home)
-*One or more BAM files that were aligned with [BWA] (http://bio-bwa.sourceforge.net/)
-*A list of gaps within your reference genome fasta file in [BED format](http://genome.ucsc.edu/FAQ/FAQformat.html#format1)
+* A reference genome fasta file indexed using [MrsFast-Ultra](http://mrsfast.sourceforge.net/Home)
+* One or more BAM files that were aligned with [BWA] (http://bio-bwa.sourceforge.net/)
+* A list of gaps within your reference genome fasta file in [BED format](http://genome.ucsc.edu/FAQ/FAQformat.html#format1)
 
 Further information on input data can be found within the [input data page](https://github.com/njdbickhart/RAPTR-SV/wiki/input).
 
 #Modes
 RAPTR-SV currently has only two modes:
-*[preprocess](https://github.com/njdbickhart/RAPTR-SV/wiki/preprocess)
-*[cluster](https://github.com/njdbickhart/RAPTR-SV/wiki/cluster)
+* [preprocess](https://github.com/njdbickhart/RAPTR-SV/wiki/preprocess)
+* [cluster](https://github.com/njdbickhart/RAPTR-SV/wiki/cluster)
 
 Please see their respective pages for more details on usage and inputs.
 
