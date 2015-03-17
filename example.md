@@ -108,3 +108,16 @@ Cluster mode should generate three additional files, which contain your final SV
 * sample.cluster.tand   <- Tandem duplication SVs
 
 ##Workflow step four: Subsequent use
+While I work on improving the general ease of use of the program, I have included several "helper" programs in my GitHub account to help process the data from RAPTR-SV into better callsets. From personal use, here are my suggestions (I would be very happy to hear of your user experience and/or custom utilities, so please feel free to contact me at the above listed email address!):
+
+####Filtering
+
+I have created a filtration program (written in perl) that helps narrow down the list of RAPTR-SV calls to a more manageable size, and format the output into a more standard type (here: BED format). In order to run this program, you will need to clone my "perl_toolchain" repository and run a local::lib setup using the install scripts in the base folder of the repository. The repository is at this address: https://github.com/njdbickhart/perl_toolchain
+
+Here is an example usage of the filtration program:
+
+    $ perl ~/perl_toolchain/sequence_data_scripts/filterRAPTRSVFiles.pl -b sample.sorted.nodup.bam -i sample.cluster.deletions -o output.filtered.bed
+
+####Annotation
+
+Usually, you will want to check to see if your SV calls intersect with other genomic features (ie. genes). I have created a java program that will automatically intersect your SV calls from RAPTR-SV (from the filtered script, or raw output) with multiple genomic feature files, and generate a spreadsheet using the jxl library (http://jexcelapi.sourceforge.net/ ). The repository for this program is at this address: https://github.com/njdbickhart/AnnotateUsingGenomicInfo
